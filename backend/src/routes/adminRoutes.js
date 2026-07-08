@@ -14,7 +14,7 @@ import { rateLimit } from "../middleware/rateLimitMiddleware.js";
 
 const adminRouter = express.Router();
 
-adminRouter.post("/create", signup);
+adminRouter.post("/create",adminAuth, signup);
 adminRouter.patch(
   "/update-message-status/:id",
   protectRoute,

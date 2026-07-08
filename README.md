@@ -344,7 +344,7 @@ npm run dev       # runs on http://localhost:5173
 
 ### 5. Create the first admin user
 
-Use the `/api/admin/create` endpoint (no auth required) to seed your first admin:
+Use the `/api/admin/create` endpoint first comment the admin auth to seed your first admin:
 
 ```bash
 curl -X POST http://localhost:5000/api/admin/create \
@@ -385,7 +385,7 @@ curl -X POST http://localhost:5000/api/admin/create \
 To allow a new frontend origin without code changes, just update `FRONTEND_ORIGINS` in your Render environment:
 
 ```
-FRONTEND_ORIGINS=https://chit.pictmun.in,https://mun-chits-hardik.vercel.app
+FRONTEND_ORIGINS=https://your-origin.com
 ```
 
 ---

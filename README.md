@@ -225,7 +225,7 @@ All routes are prefixed with `/api`.
 
 | Method | Endpoint | Auth | Role | Description |
 |---|---|---|---|---|
-| `POST` | `/create` | — | — | Create a single user account. |
+| `POST` | `/create` |✅ | ADMIN | Create a single user account. |
 | `POST` | `/bulk-create` | ✅ | — | Bulk-create users from CSV. Rate limited. |
 | `PATCH` | `/update-message-status/:id` | ✅ | EB | Approve or reject a chit + set score. |
 | `GET` | `/get-messages` | ✅ | EB | Get all chits across the conference. |
